@@ -1,0 +1,26 @@
+name: Template CI
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  validate-template:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - name: Validate template files
+        shell: python
+        run: |
+          from pathlib import Path
+          required = [
+              Path('README.md'),
+              Path('templates/PROJECT_README.md'),
+              Path('docs/GITHUB-OPS-CHECKLIST.md'),
+              Path('.github/PULL_REQUEST_TEMPLATE.md'),
+          ]
+          missing = [str(p) for p in required if not p.exists()]
+          if missing:
+              raise SystemExit('Missing required template files: ' + ', '.join(missing))
+          print('Template files present.')

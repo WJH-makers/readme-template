@@ -1,0 +1,16 @@
+name: Question
+description: Ask a usage or learning question
+title: "question: "
+labels: ["question", "needs-triage"]
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: Question
+      description: Include what you tried and what confused you.
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
