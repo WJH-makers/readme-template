@@ -1,42 +1,29 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:GRADIENT_1,100:GRADIENT_2&height=180&section=header&text=项目名称&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=一行简介&descAlignY=55&descAlign=50" width="100%" />
-</p>
+# README Template for New Projects
 
-| 类别 | 技术栈 |
-|------|--------|
-| **语言** | `xxx` |
-| **框架** | `xxx` |
-
-## 📋 简介
-
-一句话描述这个项目的功能与定位。
-
-## 🚀 快速开始
-
-```bash
-# 安装依赖
-命令
-
-# 运行
-命令
-```
-
-## ✨ 功能特性
-
-- **特性一**：说明
-- **特性二**：说明
-
-## 🏗️ 项目结构
-
-```
-Project/
-├── src/             # 源代码
-├── tests/           # 测试
-└── README.md
-```
-
----
+> A reusable 2026-ready README skeleton for WJH-makers projects: clear positioning, reproducible setup, testing, deployment notes, and GitHub hygiene.
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:GRADIENT_2,100:GRADIENT_1&height=100&section=footer" width="100%" />
+  <img alt="Template" src="https://img.shields.io/badge/template-README-blue?style=for-the-badge&logo=github" />
+  <img alt="Security" src="https://img.shields.io/badge/security-no%20secrets-red?style=for-the-badge" />
+  <img alt="Docs" src="https://img.shields.io/badge/docs-copy%20and%20adapt-green?style=for-the-badge" />
 </p>
+
+## How to use
+
+1. Click **Use this template** on GitHub, or copy `templates/PROJECT_README.md` into a project as `README.md`.
+2. Replace every `{PLACEHOLDER}`.
+3. Copy matching GitHub files from `.github/` and `templates/`.
+4. Run the checklist in `docs/GITHUB-OPS-CHECKLIST.md` before publishing.
+
+## Included GitHub best-practice assets
+
+- Project README skeleton with screenshots, quick start, architecture, testing, deployment, roadmap, security, and license sections.
+- Issue forms and pull request template.
+- Dependabot baseline for GitHub Actions.
+- Generic CI workflow that validates this template repository.
+- GitHub operations checklist for new repositories.
+
+## Related defaults
+
+- Default account-wide community files: [`WJH-makers/.github`](https://github.com/WJH-makers/.github)
+- Personal profile repository: [`WJH-makers/WJH-makers`](https://github.com/WJH-makers/WJH-makers)
